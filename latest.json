@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "0.0.20",
-  "tag": "v0.0.20",
-  "commit": "676644a9cd56b837fe8058d075c7decf38443edc",
-  "releaseNotesUrl": "https://github.com/nluken74/BloodBuddy-release-info/blob/main/releases/v0.0.20.md",
-  "releaseUrl": "https://github.com/nluken74/BloodBuddy/releases/tag/v0.0.20"
+  "version": "0.0.21",
+  "tag": "v0.0.21",
+  "commit": "79233a8f2c54fb51ee2ae09c9f038fa9989893fb",
+  "releaseNotesUrl": "https://github.com/nluken74/BloodBuddy-release-info/blob/main/releases/v0.0.21.md",
+  "releaseUrl": "https://github.com/nluken74/BloodBuddy/releases/tag/v0.0.21"
 }
